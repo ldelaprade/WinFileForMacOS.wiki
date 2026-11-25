@@ -1,5 +1,6 @@
 Welcome to the WinFileForMacOS wiki!
 
+Started as a File Browser to replace the Annoying MacOS Finder,
 It's no longer a MacOS only app. 
 Windows, Linux MacOS Intel, MacOS Arm are also supported
 
